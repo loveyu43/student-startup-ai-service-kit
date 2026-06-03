@@ -1,0 +1,27 @@
+{
+  "name": "student-startup-ai-service-kit",
+  "version": "0.1.0",
+  "description": "Japanese AI-agent workflow templates and validation data for students and early-stage startups.",
+  "type": "module",
+  "bin": {
+    "student-startup-ai-service-kit": "bin/student-startup-ai-service-kit.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node bin/student-startup-ai-service-kit.mjs validate",
+    "validate:services": "node bin/student-startup-ai-service-kit.mjs validate:services",
+    "validate:dataset": "node bin/student-startup-ai-service-kit.mjs validate:dataset"
+  },
+  "keywords": [
+    "ai-agent",
+    "student",
+    "startup",
+    "workflow-template",
+    "japanese",
+    "mvp"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
